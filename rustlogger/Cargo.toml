@@ -26,4 +26,4 @@ nix = { version = "0.31", features = ["term", "process", "signal", "poll"] }
 portable-pty = "0.9"
 # SetConsoleMode (raw-mode-equivalent) and SetConsoleCtrlHandler
 # (signal-equivalent) - only the two Win32 namespaces those calls live in.
-windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Console"] }
+windows = { version = "0.101", features = ["Win32_Foundation", "Win32_System_Console"] }
